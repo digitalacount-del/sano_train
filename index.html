@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <title>京とれいん 雅洛（7006F）6両編成 3D VRシミュレーター</title>
   <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.7.0/dist/aframe-extras.min.js"></script>
   <style>
     body { margin: 0; overflow: hidden; font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif; }
     #ui-overlay {
@@ -197,7 +198,7 @@
     <a-entity id="scene-sun" light="type: directional; intensity: 0.9; color: #ffffff" position="10 20 15"></a-entity>
 
     <!-- Camera Rig (Eye level ~1.70m above floor y=0.1 -> y=1.80) -->
-    <a-entity id="rig" position="0 0.1 0" wasd-controls="acceleration: 24">
+    <a-entity id="rig" position="0 0.1 0" wasd-controls="acceleration: 24" movement-controls>
       <a-camera id="camera" position="0 1.70 0" look-controls="pointerLockEnabled: false">
         <a-cursor fuse="false" raycaster="objects: .clickable" scale="0.6 0.6 0.6" color="#ffd700"></a-cursor>
       </a-camera>
